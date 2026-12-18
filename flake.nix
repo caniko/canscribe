@@ -5,7 +5,7 @@
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 
     harbor-py = {
-      url = "git+https://github.com/caniko/harbor-py.git?rev=9a6231b80acdaa29e2d2bd7145db08c71ddf1fd1";
+      url = "git+https://github.com/caniko/harbor-py.git?rev=73d2a08d7baa1b2189d23bb3dc6500acaeb77dc8";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
